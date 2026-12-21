@@ -1,0 +1,1 @@
+Read spec.md fully before doing anything, and update its Status section when you finish.

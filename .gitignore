@@ -1,0 +1,11 @@
+converted/
+meshgraphnets/
+sfem/
+PDEBench/
+__pycache__/
+*.h5
+*.pt
+*.tfrecord
+*.pdf
+*.docx
+!OUR Proposal - Pakhi Pragya Sinha.pdf
